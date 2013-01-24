@@ -21,13 +21,15 @@
 
 ## Note: The above CSS-like ones support nesting
 
+As long as we are clear that ambiguous cases are interpreted as relations, not selectors.
+
     head-outer-selector {
       wrap: http://www.template.com/template; 
       inner-selector-1 {
         relation1: tail1;
         relation1: tail2;
       }
-   }
+    }
 
       
       
