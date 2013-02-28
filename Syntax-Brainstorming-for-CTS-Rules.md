@@ -7,7 +7,7 @@ This document contains sketches of several ways we could represent this.
 * Python-style
 
 
-    relation(HEAD, TAIL, arg1=val1, arg2=val2)
+      relation(HEAD, TAIL, arg1=val1, arg2=val2)
 
 * CSS-style
 
