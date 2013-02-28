@@ -6,9 +6,11 @@ This document contains sketches of several ways we could represent this.
 
 * Python-style
 
+
     relation(HEAD, TAIL, arg1=val1, arg2=val2)
 
 * CSS-style
+
 
     head {
       relation: tail;
@@ -17,6 +19,7 @@ This document contains sketches of several ways we could represent this.
     }
 
 * CSS-style with Property Value list
+
 
     HEAD {
       relation: TAIL {
