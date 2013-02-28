@@ -1,0 +1,53 @@
+A **CTS Rule** specifies a directed relation between two selectors. `SELECTOR1 ---> SELECTOR2`. The relation is labeled with a name and optional key-value dictionary of arguments. In other words:
+
+    TAIL SELECTOR  -----relation, {key1: val1, key2: val2}-----> HEAD SELECTOR
+
+This document contains sketches of several ways we could represent this.
+
+* Python-style
+
+    relation(HEAD, TAIL, arg1=val1, arg2=val2)
+
+* CSS-style
+
+    head {
+      relation: tail;
+      relation-arg1: val1;
+      relation-arg2: val2;
+    }
+
+* CSS-style with Property Value list
+
+    HEAD {
+      relation: TAIL {
+        arg1: val1;
+        arg2: val2;
+      };
+    }
+
+Note that this syntax could still support CSS selector nesting:
+
+    HEAD-OUTER {
+      wrap: TAIL-OUTER; 
+      HEAD-INNER {
+        relation1: TAIL-INNER;
+      }
+    }
+
+* Arc-based
+
+    relation {
+      HEAD <- TAIL;
+      arg1: val1;
+      arg2: val2;
+    }
+
+The nice thing about this approach is it makes the directionality explicit. E.g, contrast to:
+
+    relation {
+      HEAD -> TAIL;
+      arg1: val1;
+      arg2: val2;
+    }
+
+Nesting isn't really possible with this approach since the relation, not the HEAD selector, is the part that comes outside of the `{...}` blocks.
