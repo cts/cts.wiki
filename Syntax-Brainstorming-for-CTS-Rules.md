@@ -8,14 +8,23 @@ This document contains sketches of several ways we could represent this.
 
         relation(HEAD, TAIL, arg1=val1, arg2=val2)
 
-* CSS-style
+  And inline would be
 
+        <div data-cts="relation(this, TAIL, arg1=val1...)" />
+
+  No nesting is possible.
+
+* CSS-style
 
         head {
           relation: tail;
           relation-arg1: val1;
           relation-arg2: val2;
         }
+
+   And inline is the same as CSS-style inline.
+
+   Nesting is the same as CSS-style nesting.
 
 * CSS-style with Property Value list
 
@@ -26,7 +35,9 @@ This document contains sketches of several ways we could represent this.
           };
         }
 
-Note that this syntax could still support CSS selector nesting:
+   Inline is the same as CSS inline.
+
+   Nesting also remains the same:
 
         HEAD-OUTER {
           wrap: TAIL-OUTER; 
@@ -43,7 +54,11 @@ Note that this syntax could still support CSS selector nesting:
           arg2: val2;
         }
 
-The nice thing about this approach is it makes the directionality explicit. E.g, contrast to:
+   Inline would be accomplished with a this keyword
+
+       <div data-cts="relation { this <- TAIL; arg1: val1 }" />
+
+   The nice thing about this approach is it makes the directionality explicit. E.g, contrast to:
 
         relation {
           HEAD -> TAIL;
@@ -51,4 +66,4 @@ The nice thing about this approach is it makes the directionality explicit. E.g,
           arg2: val2;
         }
 
-Nesting isn't really possible with this approach since the relation, not the HEAD selector, is the part that comes outside of the `{...}` blocks.
+   Nesting isn't really possible with this approach since the relation, not the HEAD selector, is the part that comes outside of the `{...}` blocks.
