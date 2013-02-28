@@ -4,7 +4,7 @@ A **CTS Rule** specifies a directed relation between two selectors. `SELECTOR1 -
 
 This document contains sketches of several ways we could represent this.
 
-* Python-style
+* **Python-style**
 
         relation(HEAD, TAIL, arg1=val1, arg2=val2)
 
@@ -14,7 +14,7 @@ This document contains sketches of several ways we could represent this.
 
   No nesting is possible.
 
-* CSS-style
+* **CSS-style**
 
         head {
           relation: tail;
@@ -26,7 +26,7 @@ This document contains sketches of several ways we could represent this.
 
    Nesting is the same as CSS-style nesting.
 
-* CSS-style with Property Value list
+* **CSS-style with Property Value list**
 
         HEAD {
           relation: TAIL {
@@ -46,7 +46,7 @@ This document contains sketches of several ways we could represent this.
           }
         }
 
-* Arc-based
+* **Arc-based**
 
         relation {
           HEAD <- TAIL;
