@@ -10,7 +10,7 @@ Now you can load those files in your web browser.
 
 In the `index.html` file, link to the CTS library (we'll use Cloudstitch.js since it's the most up to date version) and the treesheet.
 
-```
+```html
 <html>
   <head>
     <script src="http://cloudstitch.io/release/cloudstitch.js"></script>
